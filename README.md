@@ -1,11 +1,8 @@
 # Dự đoán bệnh tim mạch từ ECG 12 chuyển đạo trên Apache Spark
 
-Đồ án môn học **IE212.R11.VB2.1 – Công nghệ dữ liệu lớn**, Trường Đại học Công nghệ Thông tin, ĐHQG-HCM.
+Đồ án môn học  Công nghệ dữ liệu lớn**, Trường Đại học Công nghệ Thông tin, ĐHQG-HCM.
 
 | | |
-|---|---|
-| Giảng viên hướng dẫn | TS. Hà Minh Tân |
-| Nhóm thực hiện | Nhóm 7 – Hồ Cương Tuấn (24540033) |
 | Thời gian | 10/2026 – 12/2026 |
 
 Dự án xây dựng một pipeline dữ liệu lớn bằng **PySpark + Spark MLlib** để phân loại điện tâm đồ (ECG)
