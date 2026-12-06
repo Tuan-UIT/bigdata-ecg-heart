@@ -1,0 +1,11 @@
+ecg_id,superclasses,label_bin,scp_codes
+9,NORM,0,"{'NORM': 100.0, 'SR': 0.0}"
+38,NORM,0,"{'NORM': 100.0, 'SR': 0.0}"
+63,MI,1,"{'ASMI': 15.0, 'ABQRS': 0.0, 'SR': 0.0}"
+175,MI,1,"{'IMI': 15.0, 'ABQRS': 0.0, 'SR': 0.0}"
+116,STTC,1,"{'NDT': 100.0, 'SR': 0.0}"
+128,STTC,1,{'NDT': 100.0}
+65,CD,1,"{'IRBBB': 100.0, 'SR': 0.0}"
+157,CD,1,"{'LAFB': 100.0, 'SR': 0.0}"
+1219,HYP,1,"{'LVH': 35.0, 'VCLVH': 0.0, 'STACH': 0.0}"
+1307,HYP,1,"{'LVH': 50.0, 'VCLVH': 0.0, 'SR': 0.0}"

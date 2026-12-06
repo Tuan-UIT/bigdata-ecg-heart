@@ -1,0 +1,37 @@
+{
+  "n_diagnostic_codes_in_mapping": 44,
+  "n_records_labelled": 21388,
+  "n_records_all_diag_codes_100": 14367,
+  "n_diag_code_occurrences": 30721,
+  "diag_code_likelihood_counts": {
+    "0.0": 213,
+    "10.0": 1,
+    "14.0": 1,
+    "15.0": 1752,
+    "30.0": 1,
+    "34.0": 1,
+    "35.0": 417,
+    "50.0": 3244,
+    "80.0": 2221,
+    "100.0": 22870
+  },
+  "diag_codes_with_likelihood_0": {
+    "NST_": 208,
+    "DIG": 4,
+    "LNGQT": 1
+  },
+  "SR_likelihood_counts": {
+    "0.0": 16748
+  },
+  "non_diag_codes_with_likelihood_gt0": {
+    "PVC": 1027,
+    "PACE": 287,
+    "AFLT": 56,
+    "AFIB": 48,
+    "PAC": 37,
+    "PSVT": 24,
+    "BIGU": 24,
+    "STACH": 4
+  },
+  "note": "max_* = likelihood lớn nhất trong các mã chẩn đoán thuộc siêu lớp đó của một bản ghi; max_other gồm 0 và các giá trị hiếm (10, 14, 30, 34). Nhãn huấn luyện KHÔNG dùng likelihood."
+}

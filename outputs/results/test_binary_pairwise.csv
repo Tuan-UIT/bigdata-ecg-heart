@@ -1,0 +1,4 @@
+comparison,AUC_diff,CI_low,CI_high,bootstrap_p
+GBT - LogisticRegression,0.0170,0.0084,0.0261,0.0000
+GBT - RandomForest,0.0045,-0.0016,0.0100,0.1440
+GBT - Baseline_AgeSex_LR,0.1701,0.1497,0.1918,0.0000

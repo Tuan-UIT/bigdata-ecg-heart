@@ -1,0 +1,10 @@
+# Đã kiểm thử với các phiên bản dưới đây (Java 21, Python 3.12/3.13)
+pyspark==4.2.0
+pandas==2.3.3          # PySpark 4.x chưa hỗ trợ đầy đủ pandas >= 3
+numpy==2.5.4
+scipy==1.18.1
+pyarrow==26.0.0
+wfdb==4.3.1
+scikit-learn==1.9.1    # chỉ dùng để tính chỉ số + bootstrap; mô hình huấn luyện bằng Spark MLlib
+matplotlib==3.11.2
+streamlit==1.66.0

@@ -1,0 +1,19 @@
+{
+  "n_records": 21799,
+  "n_patients": 18869,
+  "n_male": 11354,
+  "n_female": 10445,
+  "age_mean": 59.9,
+  "age_median": 62.0,
+  "age_min": 2.0,
+  "age_max": 90.0,
+  "min_samples": 1000,
+  "max_samples": 1000,
+  "fs": 100,
+  "n_leads": 12,
+  "total_data_points": 261588000,
+  "n_no_diag_label": 411,
+  "duration_seconds": 10.0,
+  "note_sex_coding": "PTB-XL: sex 0 = nam, 1 = nữ",
+  "note_age": "tuổi > 89 bị ẩn danh thành 300 trong dữ liệu gốc, đã đưa về 90"
+}

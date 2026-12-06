@@ -1,0 +1,20 @@
+{
+  "split": {
+    "train": 17084,
+    "val": 2146,
+    "train_patients": 14823,
+    "val_patients": 1917,
+    "patients_overlap_train_val": 0
+  },
+  "class_weights_train": {
+    "w0": 1.1793455750379678,
+    "w1": 0.8680012193882736
+  },
+  "best_binary_model": "GBT",
+  "best_binary_threshold": 0.3656743310062337,
+  "n_features": 152,
+  "seed": 42,
+  "quick_mode": false,
+  "test_fold_evaluated": false,
+  "total_seconds": 2333.0
+}

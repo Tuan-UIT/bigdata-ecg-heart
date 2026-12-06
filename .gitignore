@@ -1,0 +1,25 @@
+# Dữ liệu gốc PTB-XL (tải theo README) và dữ liệu trung gian sinh ra
+data/ptb-xl/*
+!data/ptb-xl/DAT_DU_LIEU_O_DAY.txt
+data/processed/
+data/mock-ptb-xl/
+data/mock-processed/
+outputs-mock/
+
+# Python / môi trường
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Hệ điều hành / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.zip

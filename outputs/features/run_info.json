@@ -1,0 +1,8 @@
+{
+  "n_records_with_features": 21799,
+  "n_features_signal": 150,
+  "n_features_total_with_age_sex": 152,
+  "n_partitions": 48,
+  "records_missing_beat_features": 36,
+  "seconds_feature_extraction_and_write": 181.0
+}

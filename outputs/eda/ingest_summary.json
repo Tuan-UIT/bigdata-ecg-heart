@@ -1,0 +1,15 @@
+{
+  "n_records": 21799,
+  "n_patients": 18869,
+  "fs_values": [
+    100
+  ],
+  "n_samples_values": [
+    1000
+  ],
+  "expected_n_samples": 1000,
+  "expected_fs": 100,
+  "n_without_diagnostic_label": 411,
+  "n_partitions_read": 48,
+  "seconds": 598.1
+}

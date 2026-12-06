@@ -1,0 +1,28 @@
+[cores] cores=1 fraction=1.0 rep=1: feature=128.0s train=22.6s
+[cores] cores=2 fraction=1.0 rep=1: feature=65.9s train=18.4s
+[cores] cores=4 fraction=1.0 rep=1: feature=47.2s train=15.6s
+[cores] cores=8 fraction=1.0 rep=1: feature=64.9s train=17.9s
+[data] cores=8 fraction=0.25 rep=1: feature=45.7s train=12.6s
+[data] cores=8 fraction=0.5 rep=1: feature=46.5s train=14.4s
+[cores] cores=1 fraction=1.0 rep=2: feature=126.1s train=23.7s
+[cores] cores=2 fraction=1.0 rep=2: feature=63.4s train=16.9s
+[cores] cores=4 fraction=1.0 rep=2: feature=45.8s train=15.8s
+[cores] cores=8 fraction=1.0 rep=2: feature=53.1s train=17.8s
+[data] cores=8 fraction=0.25 rep=2: feature=44.3s train=12.8s
+[data] cores=8 fraction=0.5 rep=2: feature=46.6s train=15.0s
+[cores] cores=1 fraction=1.0 rep=3: feature=122.4s train=21.5s
+[cores] cores=2 fraction=1.0 rep=3: feature=60.5s train=17.4s
+[cores] cores=4 fraction=1.0 rep=3: feature=45.6s train=15.5s
+[cores] cores=8 fraction=1.0 rep=3: feature=52.8s train=17.6s
+[data] cores=8 fraction=0.25 rep=3: feature=42.6s train=12.6s
+[data] cores=8 fraction=0.5 rep=3: feature=45.3s train=14.5s
+                            feature_s              train_s          
+                                 mean       std       mean       std
+experiment cores fraction                                           
+cores      1     1.00      125.525428  2.837271  22.566292  1.100692
+           2     1.00       63.278976  2.676112  17.548752  0.739972
+           4     1.00       46.194233  0.837139  15.657462  0.130299
+           8     1.00       56.957284  6.883226  17.731514  0.152424
+data       8     0.25       44.183067  1.582605  12.674772  0.119897
+                 0.50       46.121964  0.720267  14.644898  0.288996
+                 1.00       56.957284  6.883226  17.731514  0.152424

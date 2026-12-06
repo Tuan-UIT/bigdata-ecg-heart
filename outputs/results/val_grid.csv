@@ -1,0 +1,18 @@
+task,model,params,val_AUC,fit_seconds
+binary,LogisticRegression,"regParam=0.001, elasticNetParam=0.0, maxIter=300",0.9125,43.0000
+binary,LogisticRegression,"regParam=0.001, elasticNetParam=0.5, maxIter=300",0.9121,128.6000
+binary,LogisticRegression,"regParam=0.01, elasticNetParam=0.0, maxIter=300",0.9113,22.8000
+binary,LogisticRegression,"regParam=0.01, elasticNetParam=0.5, maxIter=300",0.9046,30.1000
+binary,LogisticRegression,"regParam=0.1, elasticNetParam=0.0, maxIter=300",0.9014,15.8000
+binary,LogisticRegression,"regParam=0.1, elasticNetParam=0.5, maxIter=300",0.8743,16.8000
+binary,LogisticRegression,"regParam=0.0001, elasticNetParam=0.0, maxIter=300",0.9123,76.4000
+binary,LogisticRegression,"regParam=0.0001, elasticNetParam=0.5, maxIter=300",0.9124,113.8000
+binary,RandomForest,"numTrees=100, maxDepth=8, featureSubsetStrategy=sqrt, subsamplingRate=0.8",0.9155,8.9000
+binary,RandomForest,"numTrees=100, maxDepth=12, featureSubsetStrategy=sqrt, subsamplingRate=0.8",0.9228,18.0000
+binary,RandomForest,"numTrees=300, maxDepth=8, featureSubsetStrategy=sqrt, subsamplingRate=0.8",0.9166,22.3000
+binary,RandomForest,"numTrees=300, maxDepth=12, featureSubsetStrategy=sqrt, subsamplingRate=0.8",0.9233,56.4000
+binary,RandomForest,"numTrees=300, maxDepth=16, featureSubsetStrategy=sqrt, subsamplingRate=0.8",0.9259,99.5000
+binary,GBT,"maxDepth=4, maxIter=100, stepSize=0.1, featureSubsetStrategy=all, subsamplingRate=0.8",0.9296,54.1000
+binary,GBT,"maxDepth=6, maxIter=100, stepSize=0.1, featureSubsetStrategy=all, subsamplingRate=0.8",0.9308,85.1000
+binary,GBT,"maxDepth=6, maxIter=200, stepSize=0.1, featureSubsetStrategy=all, subsamplingRate=0.8",0.9333,180.2000
+binary,GBT,"maxDepth=8, maxIter=100, stepSize=0.1, featureSubsetStrategy=all, subsamplingRate=0.8",0.9219,140.8000
